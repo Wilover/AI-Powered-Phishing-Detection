@@ -1,0 +1,7 @@
+__MACOSX/
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+/data/clean_data.csv
+/results/
